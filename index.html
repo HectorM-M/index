@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Quieres ser mi Valentine?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="background">
+    <span>💖</span>
+    <span>💘</span>
+    <span>💕</span>
+    <span>❤️</span>
+    <span>💗</span>
+    <span>💞</span>
+  </div>
+
+  <div class="card">
+    <h1>¿Quieres ser mi Valentine? 💖</h1>
+
+    <div class="buttons">
+      <button class="yes" onclick="acepta()">Sí 💖</button>
+      <button class="no" id="no">No 🙃</button>
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    function acepta() {
+      document.body.innerHTML = `
+        <div class="final">
+          <h1>Yo sabia que si, colochita💖</h1>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
